@@ -1,0 +1,15 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+.doc/
+target/
+fuzz/target/
+fuzz/corpus/
+fuzz/artifacts/
+fuzz/coverage/
+ordstate-py/.venv/
+ordstate-py/.pytest_cache/
+ordstate-py/target/
+ordstate-py/dist/
+ordstate-py/python/ordstate/*.so
+ordstate-py/python/ordstate/*.pyd
+ordstate-go/*.pc
+**/__pycache__/
